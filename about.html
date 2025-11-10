@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About - Opulentia</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+<header>
+  <h2 class="brand">OPULENTIA</h2>
+  <div id="menuToggle" class="hamburger">☰</div>
+
+  <nav class="nav-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="market.html">Market</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#section2" class="btn chatBtn">Chat us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+  <section id="section1" class="section">
+    <div style="display:flex; gap:1.25rem; align-items:flex-start;">
+      <div style="flex:1;">
+        <img class="hero-img" src="image/lydieab.jpg" alt="about image" style="border-radius:12px;" />
+      </div>
+      <div style="flex:1;">
+        <h2 style="font-family:var(--font-serif); font-size:2.5rem; margin-top:0;">About</h2>
+        <h4 style="color:var(--muted)">Who We Are & What We Stand For</h4>
+
+        <div style="margin-top:1rem;">
+          <p style="max-width:40ch; text-align:justify;">
+            Opulentia is more than just a real estate professional  she’s a trusted guide,
+            a community connector, and a fierce advocate for her clients. With a strong
+            background in real estate and a heart for helping people find not just a house,
+            but a true home, Opulentia brings a personal touch to every transaction.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="section2" class="section">
+    <h2>Contact me</h2>
+
+    <!-- Contact form: names added for JS validation -->
+   <form id="contactForm">
+  <input type="text" id="fullName" placeholder="Full Name">
+  <input type="email" id="email" placeholder="Email">
+  <input type="tel" id="phone" placeholder="Phone Number">
+  <input type="text" id="budget" placeholder="Budget">
+  <input type="text" id="city" placeholder="Preferred City">
+  <input type="text" id="property" placeholder="Property Type">
+  <textarea id="message" placeholder="Message"></textarea>
+  <button type="submit">Submit</button>
+</form>
+
+  </section>
+
+  <section class="booking" style="margin-top:2rem;">
+    <h2>Book a Private Tour</h2>
+    <div>
+      <a class="btn chatBtn" href="#section2">Talk to an Agent</a>
+      <a class="btn chatBtn" href="#section2">Schedule a Tour</a>
+    </div>
+  </section>
+</main>
+<!-- QUICK LEAD POPUP -->
+<div id="quickModal" class="modal">
+  <div class="modalContent">
+    <span id="closeModal">&times;</span>
+
+    <h3>Quick Request</h3>
+
+    <form id="quickForm">
+      <input type="text" id="qName" placeholder="Your Name">
+      <input type="tel" id="qPhone" placeholder="Phone Number">
+      <textarea id="qMessage" placeholder="What do you want to find?"></textarea>
+
+      <button type="submit" class="sendBtn">Send</button>
+    </form>
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="js/opulentia.js"></script>
+
+</body>
+</html>

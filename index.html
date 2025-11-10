@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Opulentia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700;900&display=swap">
+<body>
+
+<header>
+  <h2 class="brand">OPULENTIA</h2>
+
+  <!-- HAMBURGER BUTTON FOR MOBILE -->
+  <div id="menuToggle" class="hamburger">☰</div>
+
+  <nav class="nav-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="market.html">Market</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="about.html#section2" class="btn chatBtn">Chat us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <p class="lead">
+        Experience the Opulentia Difference  Expert Guidance, Unmatched Results. Unlock
+        Your Home Buying Potential.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn chatBtn" href="about.html#section2">Chat us</a>
+      </div>
+    </div>
+
+    <div>
+      <img class="hero-img" src="image/lydie.jpg" alt="Opulentia hero image" />
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Explore Our Handpicked Selection</h2>
+
+    <!-- property rows (kept layout) -->
+    <div class="property-row">
+      <img class="property-img" src="image/L1.jpg" alt="Property 1" />
+      <div>
+        <p class="property-price">US$4,295,000</p>
+        <p class="property-meta">5 bds | 7 ba | 6,100 sqft | Active<br>607 W Gravers Ln, Philadelphia, PA</p>
+      </div>
+    </div>
+
+    <div class="property-row">
+      <img class="property-img" src="image/L2.jpg" alt="Property 2" />
+      <div>
+        <p class="property-price">US$1,485,000</p>
+        <p class="property-meta">3 bds | 3 ba | 1,820 sqft | Active<br>351 16th Avenue NE, Bellevue, WA</p>
+      </div>
+    </div>
+
+    <div class="property-row">
+      <img class="property-img" src="image/L3.jpg" alt="Property 3" />
+      <div>
+        <p class="property-price">US$3,098,000</p>
+        <p class="property-meta">5 bds | 5 ba | 4,159 sqft | Active<br>15734 SE 25th Street, Bellevue, WA</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vision section">
+    <img class="hero-img" src="image/LYDIE IMAGE HOME.jpg" alt="Vision image" style="width:50%; float:right; margin-left:1rem;" />
+    <h2 class="section-title">OUR VISION</h2>
+    <h3>Empowering Homebuyers, One Dream at a Time</h3>
+    <p>Our vision is to empower homebuyers with expert guidance, personalized service, and unparalleled market knowledge.</p>
+
+    <div style="margin-top:1rem;">
+      <a class="btn" href="about.html#section2">Meet Your Match</a> <br> <br>
+      <a class="btn" href="about.html#section2">Sell Your House</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Short Time Rentals</h2>
+      <div class="short-row">
+        <img class="property-img" src="image/short 1.jpg" alt="Short rental 1" />
+        <img class="property-img" src="image/short2.jpg" alt="Short rental 2" />
+      </div>
+
+      <div style="margin-top:0.8rem;">
+        <h4>Apartments for rent</h4>
+        <p>1441 Brandywine Rd, West Palm Beach, FL 33409</p>
+        <p>2111 Brandywine Rd, West Palm Beach, FL 33409</p>
+      </div>
+  </section>
+
+  <section class="booking">
+    <h2>Book a Private Tour</h2>
+    <div>
+      <a class="btn chatBtn" href="about.html#section2">Talk to an Agent</a> <br> <br>
+      <a class="btn chatBtn" href="about.html#section2">Schedule a Tour</a>
+    </div>
+  </section>
+</main>
+<!-- QUICK LEAD POPUP -->
+<div id="quickModal" class="modal">
+  <div class="modalContent">
+    <span id="closeModal">&times;</span>
+
+    <h3>Quick Request</h3>
+
+    <form id="quickForm">
+      <input type="text" id="qName" placeholder="Your Name">
+      <input type="tel" id="qPhone" placeholder="Phone Number">
+      <textarea id="qMessage" placeholder="What do you want to find?"></textarea>
+
+      <button type="submit" class="sendBtn">Send</button>
+    </form>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="js/opulentia.js"></script>
+
+</body>
+</html>
